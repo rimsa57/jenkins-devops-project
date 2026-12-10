@@ -10,13 +10,13 @@ pipeline {
 
         stage('Test') {
             steps {
-                sh 'python3 app.py'
+                sh 'python3 -m unittest test_app.py'
             }
         }
 
         stage('Deploy') {
             steps {
-                echo 'Deployment successful'
+                echo 'Simulated deployment successful'
             }
         }
     }
