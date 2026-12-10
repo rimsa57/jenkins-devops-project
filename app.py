@@ -4,4 +4,4 @@ def add(a, b):
 print("Hello from Jenkins!")
 print(add(5, 3))
 
-# Testing automatic Jenkins build
+# Testing GitHub webhook automation
