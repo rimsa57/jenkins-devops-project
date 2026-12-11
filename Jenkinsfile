@@ -1,6 +1,11 @@
 pipeline {
     agent any
-
+    
+environment {
+    APP_NAME = 'jenkins-devops-project'
+    DEPLOY_ENV = 'development'
+    APP_VERSION = '1.0.0'
+}
     stages {
         stage('Build') {
             steps {
@@ -38,9 +43,4 @@ stage('Deploy') {
             echo "Version: $APP_VERSION"
         '''
     }
-}
-environment {
-    APP_NAME = 'jenkins-devops-project'
-    DEPLOY_ENV = 'development'
-    APP_VERSION = '1.0.0'
 }
