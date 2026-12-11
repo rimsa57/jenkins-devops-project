@@ -30,10 +30,17 @@ pipeline {
     }
 }
 
-        stage('Deploy') {
-            steps {
-                echo 'Simulated deployment successful'
-            }
-        }
+stage('Deploy') {
+    steps {
+        sh '''
+            echo "Application: $APP_NAME"
+            echo "Environment: $DEPLOY_ENV"
+            echo "Version: $APP_VERSION"
+        '''
     }
+}
+environment {
+    APP_NAME = 'jenkins-devops-project'
+    DEPLOY_ENV = 'development'
+    APP_VERSION = '1.0.0'
 }
