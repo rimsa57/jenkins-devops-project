@@ -42,5 +42,7 @@ stage('Deploy') {
             echo "Environment: $DEPLOY_ENV"
             echo "Version: $APP_VERSION"
         '''
-    }
+     }
+   }
+ }
 }
