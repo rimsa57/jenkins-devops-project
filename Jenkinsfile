@@ -16,7 +16,7 @@ pipeline {
         stage('Credentials Test') {
     steps {
         withCredentials([string(
-            credentialsId: 'demo-api-token',
+            credentialsId: 'wrong-api-token',
             variable: 'API_TOKEN'
         )]) {
             sh '''
