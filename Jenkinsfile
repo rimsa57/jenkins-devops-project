@@ -8,10 +8,11 @@ environment {
 }
     stages {
         stage('Build') {
-            steps {
-                sh 'python3 -m py_compile app.py'
-            }
-        }
+        steps {
+        sh 'python3 -m py_compile app.py'
+        sh 'echo "Build environment: $DEPLOY_ENV"'
+    }
+}
 
         stage('Test') {
             steps {
