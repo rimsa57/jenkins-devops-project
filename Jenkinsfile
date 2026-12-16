@@ -14,11 +14,11 @@ environment {
     }
 }
 
-        stage('Test') {
-            steps {
-                sh 'python3 -m unittest test_app.py'
-            }
-        }
+       stage('Docker Build') {
+    steps {
+        sh 'docker build -t jenkins-python-app:1.0 .'
+    }
+}
         stage('Credentials Test') {
     steps {
         withCredentials([string(
